@@ -1,0 +1,124 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A stunning cityscape at dusk, representing global reach and opportunities.",
+      "imageUrl": "https://images.unsplash.com/photo-1502921982-f2471545c93b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMHNreWxpbmV8ZW58MHx8fHwxNzYyMTEzMjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city skyline"
+    },
+    {
+      "id": "about-mission",
+      "description": "A mountain peak under a clear blue sky, symbolizing ascent and achieving goals.",
+      "imageUrl": "https://images.unsplash.com/photo-1468780128315-9f3bd5708399?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3VudGFpbiUyMHBlYWt8ZW58MHx8fHwxNzYyMTk0MzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain peak"
+    },
+    {
+      "id": "team-1",
+      "description": "Professional headshot of a team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1607990283143-e81e7a2c9349?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODc0NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "team-2",
+      "description": "Professional headshot of a team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODc0NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "team-3",
+      "description": "Professional headshot of a team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODc0NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "industry-tech",
+      "description": "Close-up of a futuristic circuit board.",
+      "imageUrl": "https://images.unsplash.com/photo-1580584126903-c17d41830450?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaXJjdWl0JTIwYm9hcmR8ZW58MHx8fHwxNzYyMTk0NTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "circuit board"
+    },
+    {
+      "id": "industry-healthcare",
+      "description": "Modern and clean medical equipment in a lab.",
+      "imageUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZWRpY2FsJTIwZXF1aXBtZW50fGVufDB8fHx8MTc2MjE5NTg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical equipment"
+    },
+    {
+      "id": "industry-retail",
+      "description": "A stylized shopping cart against a colorful background.",
+      "imageUrl": "https://images.unsplash.com/photo-1664455340023-214c33a9d0bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaG9wcGluZyUyMGNhcnR8ZW58MHx8fHwxNzYyMDk2ODg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shopping cart"
+    },
+    {
+      "id": "industry-aerospace",
+      "description": "The wing of an airplane flying above the clouds.",
+      "imageUrl": "https://images.unsplash.com/photo-1603757945303-2d5db4c6b2eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhaXJwbGFuZSUyMHdpbmd8ZW58MHx8fHwxNzYyMTA1OTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "airplane wing"
+    },
+    {
+      "id": "resource-logistics",
+      "description": "An aerial view of a busy port with shipping containers.",
+      "imageUrl": "https://images.unsplash.com/photo-1605732562742-3023a888e56e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzaGlwcGluZyUyMGNvbnRhaW5lcnN8ZW58MHx8fHwxNzYyMTEyODg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shipping containers"
+    },
+    {
+      "id": "resource-market",
+      "description": "A digital screen showing stock market charts.",
+      "imageUrl": "https://images.unsplash.com/photo-1691643158804-d3f02eb456a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdG9jayUyMGNoYXJ0fGVufDB8fHx8MTc2MjA5NTcyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stock chart"
+    },
+    {
+      "id": "resource-tech",
+      "description": "A developer's laptop with code on the screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1523800503107-5bc3ba2a6f81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYXB0b3AlMjBjb2RlfGVufDB8fHx8MTc2MjIwMDU5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop code"
+    },
+    {
+      "id": "exhibition-booth",
+      "description": "A trade exhibition booth.",
+      "imageUrl": "https://images.unsplash.com/photo-1762028892701-692dc360db08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cmFkZSUyMGV4aGliaXRpb24lMjBib290aHxlbnwxfHx8fDE3NjIxNzk1MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trade exhibition"
+    },
+    {
+      "id": "cargo-ship",
+      "description": "A cargo ship for export.",
+      "imageUrl": "https://images.unsplash.com/photo-1745268611154-523097c7fb27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjYXJnbyUyMHNoaXAlMjBleHBvcnR8ZW58MXx8fHwxNzYyMTgxOTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cargo ship"
+    },
+    {
+      "id": "global-trade",
+      "description": "Global trade and shipping.",
+      "imageUrl": "https://images.unsplash.com/photo-1759250451143-5e5aab37cc14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnbG9iYWwlMjB0cmFkZSUyMHNoaXBwaW5nfGVufDF8fHx8MTc2MjA5MTcyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "global trade"
+    },
+    {
+      "id": "factory-production",
+      "description": "Factory industrial production.",
+      "imageUrl": "https://images.unsplash.com/photo-1702460876330-d2249f1a4ba9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYWN0b3J5JTIwaW5kdXN0cmlhbCUyMHByb2R1Y3Rpb258ZW58MXx8fHwxNzYyMTgxOTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "factory production"
+    },
+    {
+      "id": "food-processing",
+      "description": "Food processing industry.",
+      "imageUrl": "https://images.unsplash.com/photo-1668838225765-daa3a5da6207?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmb29kJTIwcHJvY2Vzc2luZyUyMGluZHVzdHJ5fGVufDF8fHx8MTc2MjE2NDMzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food processing"
+    },
+    {
+      "id": "business-handshake",
+      "description": "Business partnership handshake.",
+      "imageUrl": "https://images.unsplash.com/photo-1758599543157-bc1a94fec33c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoYW5kc2hha2UlMjBidXNpbmVzcyUyMHBhcnRuZXJzaGlwfGVufDF8fHx8MTc2MjA4NzUyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business handshake"
+    },
+    {
+      "id": "textile-manufacturing",
+      "description": "Textile manufacturing.",
+      "imageUrl": "https://images.unsplash.com/photo-1675176785803-bffbbb0cd2f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZXh0aWxlJTIwbWFudWZhY3R1cmluZ3xlbnwxfHx8fDE3NjIxNzk1MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "textile manufacturing"
+    },
+    {
+      "id": "pharma-lab",
+      "description": "Pharmaceutical lab.",
+      "imageUrl": "https://images.unsplash.com/photo-1576669801838-1b1c52121e6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwaGFybWFjZXV0aWNhbCUyMGxhYnxlbnwxfHx8fDE3NjIxODE5Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pharma lab"
+    }
+  ]
+}
